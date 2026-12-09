@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+datasets.tgz
+en.subject.pdf
+
+.DS_Store
+
